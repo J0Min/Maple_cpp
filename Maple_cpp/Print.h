@@ -1,8 +1,8 @@
 #pragma once
-#include "Player.h"
-#include "Item.h"
-#include "Enemy.h"
 #include <iostream>
+
+#include "Player.h"
+#include "Enemy.h"
 #include "CHaracter.h"
 
 class Print

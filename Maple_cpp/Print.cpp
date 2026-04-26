@@ -45,7 +45,7 @@ void Print::Fight(Player& _player)
     
     int inputNum;
     
-    Enemy* _enemy = new Enemy(50,20,1,50);
+    Enemy* _enemy = new Enemy(50,100,1,50);
     cout<<"새로운 적이 나타났다"<<'\n';
     
     while (_player.isAlive() && _enemy->isAlive())

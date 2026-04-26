@@ -1,8 +1,10 @@
+#include <iostream>
 
 #include "Player.h"
-#include <iostream>
-using namespace std;
 #include "Print.h"
+
+using namespace std;
+
 int main(int argc, char* argv[])
 {
     Print _print;

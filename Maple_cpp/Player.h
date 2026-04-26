@@ -2,10 +2,9 @@
 
 #include <iostream>
 #include <vector>
-
-#include "Item.h"
-#include "Character.h"
 #include <string>
+
+#include "Character.h"
 
 using namespace std;
 

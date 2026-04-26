@@ -154,25 +154,15 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="ATK_Item.cpp" />
     <ClCompile Include="Character.cpp" />
-    <ClCompile Include="DEF_Item.cpp" />
     <ClCompile Include="Enemy.cpp" />
-    <ClCompile Include="HP_Item.cpp" />
-    <ClCompile Include="Item.cpp" />
-    <ClCompile Include="LUK_Item.cpp" />
     <ClCompile Include="Maple_cpp.cpp" />
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="Print.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="ATK_Item.h" />
     <ClInclude Include="Character.h" />
-    <ClInclude Include="DEF_Item.h" />
     <ClInclude Include="Enemy.h" />
-    <ClInclude Include="HP_Item.h" />
-    <ClInclude Include="Item.h" />
-    <ClInclude Include="LUK_Item.h" />
     <ClInclude Include="Player.h" />
     <ClInclude Include="Print.h" />
   </ItemGroup>

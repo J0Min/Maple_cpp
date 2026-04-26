@@ -1,4 +1,5 @@
 #pragma once
+
 #include "Character.h"
 
 class Enemy:public Character
@@ -13,6 +14,6 @@ public:
     {
         
     };
-    virtual void Dead() override;
+
     int Get_Gold() const{ return gold; }
 };
