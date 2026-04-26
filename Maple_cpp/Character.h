@@ -13,10 +13,10 @@ private:
 public:
     Character(int max_HP, int str = 1, int def = 1);
 
-    void Increase_HP(){ HP++; } //이 거 수정 필요
-    void Increase_Max_HP(){ Max_HP++; }
-    void Increase_STR(){STR++; }
-    void Increase_DEF(){DEF++; }
+    virtual void Increase_HP(){ HP++; } //이 거 수정 필요
+    virtual void Increase_Max_HP(){ Max_HP++; }
+    virtual void Increase_STR(){STR++; }
+    virtual void Increase_DEF(){DEF++; }
     //void Increase_LUK(){LUK++; }
     
     int Get_HP() const{ return HP; } 

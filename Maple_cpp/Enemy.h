@@ -14,4 +14,5 @@ public:
         
     };
     virtual void Dead() override;
+    int Get_Gold() const{ return gold; }
 };
