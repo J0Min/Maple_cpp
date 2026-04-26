@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 
 #include <iostream>
 using namespace std;
@@ -7,24 +7,25 @@ class Character
 {
 private:
     int HP, Max_HP;
-    int STR, DEF, LUK;
+    int STR, DEF;
+    //LUK;
 
 public:
-    Character(int max_HP, int str = 1, int def = 1, int luk = 1);
+    Character(int max_HP, int str = 1, int def = 1);
 
     void Increase_HP(){ HP++; } //이 거 수정 필요
     void Increase_Max_HP(){ Max_HP++; }
     void Increase_STR(){STR++; }
     void Increase_DEF(){DEF++; }
-    void Increase_LUK(){LUK++; }
+    //void Increase_LUK(){LUK++; }
     
     int Get_HP() const{ return HP; } 
     int Get_Max_HP() const{ return Max_HP; }
     int Get_STR() const{ return STR; }
     int Get_DEF() const{ return DEF; }
-    int Get_LUK() const{ return LUK; }
+    //int Get_LUK() const{ return LUK; }
     
-    void Minus_HP(int amount)
+    int Minus_HP(int amount)
     {
         //방어력만큼 체력이 덜깍임
         int temp = amount - DEF;
@@ -32,10 +33,11 @@ public:
         if (temp <= 0) temp = 0;
         
         HP -= (temp);
-        if (!isAlive())
-        {
-            Dead();
-        }
+        return temp;
+        // if (!isAlive())
+        // {
+        //     Dead();
+        // }
     }
     bool isAlive()
     {

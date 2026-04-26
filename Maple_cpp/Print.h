@@ -10,4 +10,8 @@ class Print
 public:
     void Run();
     void EndPrint();
+    void Fight(Player& _player);
+    void PrintLine();
+    void PrintStore(Player& _player);
+    
 };
