@@ -1,6 +1,6 @@
 #pragma once
 
-class Mage
+class Item
 {
 public:
     

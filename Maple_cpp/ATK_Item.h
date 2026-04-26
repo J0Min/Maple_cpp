@@ -1,6 +1,6 @@
 #pragma once
 
-class Rnd_Dice
+class ATK_Item
 {
 public:
     

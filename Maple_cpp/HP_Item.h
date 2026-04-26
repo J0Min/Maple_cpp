@@ -1,6 +1,6 @@
 #pragma once
 
-class Rogue
+class HP_Item
 {
 public:
     

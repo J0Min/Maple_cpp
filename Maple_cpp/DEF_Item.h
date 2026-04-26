@@ -1,6 +1,6 @@
 #pragma once
 
-class Warrior
+class DEF_Item
 {
 public:
     
