@@ -1,7 +1,12 @@
 #pragma once
+#include "Character.h"
 
-class Enemy
+class Enemy:public Character
 {
-public:
+
+private:
+    int gold;
     
+public:
+    virtual void Dead() override;
 };

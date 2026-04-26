@@ -1,28 +1,28 @@
 #pragma once
+
+#include <iostream>
 #include <vector>
+
 #include "Item.h"
+#include "Character.h"
+
+
 using namespace std;
 
-class Player
+class Player:public Character 
 {
 private:
     vector<Item> Inventory;
-    int HP, Max_HP;
-    int STR, DEF, LUK;
 
 public:
-    Player(int max_HP, int str, int def, int luk);
-    ~Player(); //나중에 고려
+    Player(int max_HP) : Character(max_HP){};
+    Player(int max_HP, int str = 1, int def = 1, int luk = 1)
+    :Character(max_HP,str,def,luk){};
     
-    void Increase_HP(){ HP++; }
-    void Increase_Max_HP(){ Max_HP++; }
-    void Increase_STR(){STR++; }
-    void Increase_DEF(){DEF++; }
-    void Increase_LUK(){LUK++; }
     
-    int Get_HP() const{ return HP; } 
-    int Get_Max_HP() const{ return Max_HP; }
-    int Get_STR() const{ return STR; }
-    int Get_DEF() const{ return DEF; }
-    int Get_LUK() const{ return LUK; }
+    
+    ~Player() = default; //나중에 고려
+    
+    // void Increase_HP(){ HP++; } //이 거 수정 필요
+    
 };
